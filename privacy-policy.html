@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Mathify</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Fredoka', sans-serif;
+            line-height: 1.7;
+            color: #332E29;
+            background: #FFF5EE;
+            padding: 0;
+            min-height: 100vh;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #A63300 0%, #FF7949 100%);
+            padding: 48px 24px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-gradient::before {
+            content: '🔒';
+            position: absolute;
+            font-size: 120px;
+            opacity: 0.1;
+            right: -20px;
+            top: -20px;
+            transform: rotate(-15deg);
+        }
+
+        h1 {
+            font-family: 'Lilita One', cursive;
+            color: white;
+            font-size: 3rem;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .last-updated {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 0.875rem;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+        }
+
+        .container {
+            max-width: 840px;
+            margin: -40px auto 0;
+            padding: 0 24px 80px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .content-card {
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(166, 51, 0, 0.08);
+        }
+
+        h2 {
+            font-family: 'Lilita One', cursive;
+            color: #A63300;
+            font-size: 1.75rem;
+            margin-top: 40px;
+            margin-bottom: 16px;
+            letter-spacing: 0.3px;
+        }
+
+        h2:first-child {
+            margin-top: 0;
+        }
+
+        .section-emoji {
+            font-size: 1.5rem;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: #5A5550;
+            font-size: 0.9375rem;
+            font-weight: 400;
+        }
+
+        ul {
+            margin: 16px 0 24px 0;
+            padding-left: 0;
+            list-style: none;
+        }
+
+        li {
+            margin-bottom: 12px;
+            color: #5A5550;
+            font-size: 0.9375rem;
+            padding-left: 32px;
+            position: relative;
+        }
+
+        li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #FF7949;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        strong {
+            color: #332E29;
+            font-weight: 600;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #F9EFE7 0%, #FFF5EE 100%);
+            border-left: 4px solid #FF7949;
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 24px 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+        }
+
+        .pill-badge {
+            display: inline-block;
+            background: #B1A5FF;
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+
+        .contact-section {
+            background: linear-gradient(135deg, #006761 0%, #00857D 100%);
+            border-radius: 20px;
+            padding: 32px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .contact-section h2 {
+            color: white;
+            margin-top: 0;
+        }
+
+        .contact-section p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 16px;
+        }
+
+        .contact-link {
+            display: inline-block;
+            background: white;
+            color: #006761;
+            padding: 12px 24px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.875rem;
+            transition: transform 0.2s;
+        }
+
+        .contact-link:hover {
+            transform: scale(0.96);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 24px;
+            color: #5A5550;
+            font-size: 0.8125rem;
+        }
+
+        .footer-emoji {
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-gradient {
+                padding: 32px 20px;
+            }
+
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            .content-card {
+                padding: 28px 20px;
+                border-radius: 16px;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .container {
+                padding: 0 16px 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero-gradient">
+        <h1>Privacy Policy</h1>
+        <p class="last-updated">Last Updated: January 2025</p>
+    </div>
+
+    <div class="container">
+        <div class="content-card">
+            <h2><span class="section-emoji">👋</span>Introduction</h2>
+            <p>Welcome to <strong>Mathify</strong>! We're a math puzzle game designed to sharpen your brain while having fun. We respect your privacy and are committed to protecting your personal data. This policy explains how we handle your information when you play our app.</p>
+
+            <h2><span class="section-emoji">📊</span>Information We Collect</h2>
+            <p>We believe in collecting only what's necessary. Here's what we gather:</p>
+            <ul>
+                <li><strong>Game Progress:</strong> Your puzzle completion status, level achievements, and stars earned are stored locally on your device</li>
+                <li><strong>Settings & Preferences:</strong> Sound effects and other app preferences</li>
+                <li><strong>Anonymous Analytics:</strong> We may collect aggregated, non-identifying usage data (like which puzzles are most popular) to improve the game</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p><strong>Important:</strong> We do NOT collect any personally identifiable information. No names, emails, phone numbers, or addresses. Ever.</p>
+            </div>
+
+            <h2><span class="section-emoji">🎯</span>How We Use Your Data</h2>
+            <p>Your data serves one purpose: making Mathify better for you.</p>
+            <ul>
+                <li>Save your progress so you can pick up where you left off</li>
+                <li>Remember your preferences (like sound settings)</li>
+                <li>Understand which puzzles are too easy or too hard</li>
+                <li>Fix bugs and improve performance</li>
+            </ul>
+
+            <h2><span class="section-emoji">💾</span>Data Storage</h2>
+            <p>All your game data lives <strong>on your device</strong>. We use Android's local storage (Room Database) to keep track of your progress and coins. This data never leaves your phone unless you choose to share achievements.</p>
+            <p style="color: #A63300; font-weight: 500;">⚠️ Uninstalling the app or clearing app data will delete your progress. There's no cloud backup.</p>
+
+            <h2><span class="section-emoji">🤝</span>Third-Party Services</h2>
+            <p>To keep Mathify running and ad-supported, we partner with trusted third parties:</p>
+
+            <span class="pill-badge">Google Play Services</span>
+            <span class="pill-badge">AdMob</span>
+            <span class="pill-badge">Firebase Analytics</span>
+
+            <p style="margin-top: 16px;">These services may collect data according to their own privacy policies. We recommend reviewing:</p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy" style="color: #A63300; font-weight: 600;">Google Privacy Policy</a></li>
+                <li><a href="https://support.google.com/admob/answer/6128543" style="color: #A63300; font-weight: 600;">AdMob Privacy</a></li>
+            </ul>
+
+            <h2><span class="section-emoji">👶</span>Children's Privacy</h2>
+            <p>Mathify is designed for all ages, including kids. We take children's privacy seriously:</p>
+            <ul>
+                <li>No registration required</li>
+                <li>No personal information collected</li>
+                <li>No chat features or user-generated content</li>
+                <li>Compliant with COPPA (Children's Online Privacy Protection Act)</li>
+            </ul>
+            <p>Parents can safely let their children play without worrying about data collection.</p>
+
+            <h2><span class="section-emoji">⚙️</span>Your Rights</h2>
+            <p>You're in control of your data:</p>
+            <ul>
+                <li><strong>View your data:</strong> All progress is visible in-app</li>
+                <li><strong>Delete your data:</strong> Use the "Reset Progress" button in Settings</li>
+                <li><strong>Remove everything:</strong> Uninstall the app to erase all local data</li>
+            </ul>
+
+            <h2><span class="section-emoji">🔄</span>Changes to This Policy</h2>
+            <p>We may update this policy occasionally to reflect new features or legal requirements. Significant changes will be announced in the app. By continuing to use Mathify after updates, you accept the revised policy.</p>
+
+            <div class="contact-section">
+                <h2>Questions?</h2>
+                <p>If you have concerns about privacy or data handling, we're here to help:</p>
+                <a href="mailto:sultonuzdev@gmail.com" class="contact-link">✉️ sultonuzdev@gmail.com</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-emoji">🧮</div>
+        <p>Mathify - Where Math Meets Fun</p>
+        <p style="opacity: 0.6; margin-top: 8px;">Made with ❤️ for puzzle lovers</p>
+    </div>
+</body>
+</html>
